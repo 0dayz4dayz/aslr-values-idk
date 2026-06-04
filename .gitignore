@@ -1,0 +1,50 @@
+# ==============================================================================
+#  STONKS EXHAUSTIVE GITIGNORE -- SHIT I DON'T WANT THE FEDS TO SEE
+# ==============================================================================
+
+# standard build artifacts
+aslr_walker
+*.o
+*.so
+*.bin
+
+# personal items (DO NOT COMMIT)
+"Jimmy Hoffa's bones.calcium"
+"D.B. Cooper's parachute.silk"
+"The actual Krabby Patty formula.pdf"
+"Epstein's flight logs (uncensored).xlsx"
+"My dignity.empty"
+"Area 51 visitor pass.card"
+"The lost city of Atlantis.coordinates"
+"Satoshi's private keys.txt"
+"Elvis's living address.gps"
+"The 13th zodiac sign.star"
+"Half-Life 3 source code (early alpha).zip"
+"The reason my dad never came back with the milk.log"
+"My crack pipe (superheated).fire"
+"The instructions for the 1-step temporal exploit.classified"
+"Evidence that idiocracy is actually a documentary.mov"
+"The location of the fountain of youth.water"
+"The secret to making gold from lead.alch"
+"The truth about the moon landing (staged in a basement).raw"
+"My sense of linear time.dissolved"
+"The cows' true plan for world domination.plan"
+
+# macOS garbage
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the middle of a house fire
+*.smoke
+*.ash
+*.soot
+"melting curtains.fabric"
+
+# ==============================================================================
+#  "i was bored and the room is still a bit smoky from the other thing."
+# ==============================================================================
